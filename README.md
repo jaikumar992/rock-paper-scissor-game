@@ -8,8 +8,7 @@ Play against the computer in a clean and responsive UI.
 ## 🚀 Live Demo
 
 🔗 **Play Here:**  
-https://your-streamlit-app-link.streamlit.app
-
+https://rock-paper-sciappr-game-vher4z7ujmgvegcmtv2odq.streamlit.app/
 ---
 
 ## 🛠 Tech Stack
